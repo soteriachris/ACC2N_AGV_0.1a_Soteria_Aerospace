@@ -39,3 +39,6 @@ Next steps: real IMU sensor input, servo motor control, and testing on a physica
 ## Author
 
 Soteria Chris - Soteria Aerospace
+## Demo Video
+
+Watch the simulation walkthrough here: [ACC2N AGV 0.1a Simulation Video](https://drive.google.com/file/d/1Ukw67Zb5zclXRPPwp4SS65r7nCWYpZh7/view?usp=drivesdk)
